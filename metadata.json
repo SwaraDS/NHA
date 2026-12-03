@@ -1,0 +1,6 @@
+{
+  "name": "Unified NHA — Swasthya Setu",
+  "description": "Unified digital healthcare portal integrating ABDM Health Locker, eSanjeevani teleconsultation, Janaushadhi generic pharmacies, and proactive AI care reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
